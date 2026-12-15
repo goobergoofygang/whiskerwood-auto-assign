@@ -6,6 +6,13 @@ BP_PATH = "/Game/Mods/AutoAssign/BP_MapLoad"   # change if your blueprint lives 
 
 VARS = [
     ('AAOn', 'bool', None, False),
+    ('BldAge', 'int', None, False),
+    ('BldScan', 'bool', None, False),
+    ('PassBld', 'object', '/Script/ProjectArco.GridActor', True),
+    ('WorkBld', 'object', '/Script/ProjectArco.GridActor', True),
+    ('CurDef', 'struct', '/Script/ProjectArco.GridActorDefinition_MasterSyncFormat', False),
+    ('FreeAgents', 'object', '/Script/ProjectArco.Prototype_Agent', True),
+    ('MisAgents', 'object', '/Script/ProjectArco.Prototype_Agent', True),
     ('ActAgent', 'object', '/Script/ProjectArco.Prototype_Agent', False),
     ('AutoPrio', 'int', None, True),
     ('BestG', 'name', None, False),
