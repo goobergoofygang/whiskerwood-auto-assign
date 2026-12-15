@@ -36,7 +36,7 @@ Please include those lines, plus what you expected, in bug reports.
 3. Run `tools/add_autoassign_vars.py` in the editor (Tools > Execute Python Script) to add BP_MapLoad's variables.
 4. Open each Blueprint's Event Graph, select all, delete, and paste the matching file from `blueprints/`.
 5. Compile, Save All, then Mod Tools > Cook & Install (copy `AutoAssign.uplugin` into the installed mod folder if it's missing).
-6. Load a save: the log should show `[AutoAssign] v1.0 ready`.
+6. Load a save: the log should show `[AutoAssign] v1.1 ready`.
 
 `workshop/` holds the Workshop description, preview and `workshop_upload.py` (Steamworks UGC through your logged-in Steam client).
 
