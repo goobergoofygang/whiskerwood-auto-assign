@@ -35,6 +35,9 @@ Stop micromanaging job slots. Auto-Assign keeps every building staffed with the 
 [*]Activity is written to modlog.txt in %LOCALAPPDATA%\Whiskerwood\Saved\Logs, tagged [AutoAssign].
 [/list]
 
+[h2]Source[/h2]
+Source code, build steps and a manual download: [url=https://github.com/goobergoofygang/whiskerwood-auto-assign]github.com/goobergoofygang/whiskerwood-auto-assign[/url]
+
 [h2]Feedback[/h2]
 Found a bug? Please post the [AutoAssign] lines from modlog.txt in the comments along with what you expected to happen.
 
