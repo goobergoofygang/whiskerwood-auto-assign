@@ -1,0 +1,197 @@
+Begin Object Class=/Script/BlueprintGraph.K2Node_Event Name="K2Node_Event_0"
+   EventReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.Actor'",MemberName="ReceiveBeginPlay")
+   bOverrideFunction=True
+   NodePosX=0
+   NodePosY=0
+   NodeGuid=FB657F3B1C3645B38E5F9863902B5B60
+   CustomProperties Pin (PinId=9CD4D2BBAC0543788388C34A75B04245,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",LinkedTo=(K2Node_CallFunction_0 02D51BE9D94E40A2BCC207773A137F35,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_MakeArray Name="K2Node_MakeArray_0"
+   NumInputs=3
+   NodePosX=300
+   NodePosY=200
+   NodeGuid=5621AD3352834591B8842DDE38F4EF33
+   CustomProperties Pin (PinId=EE9011F187EE428C83607ED043701B84,PinName="[0]",PinType.PinCategory="string",DefaultValue="Fill + guild swaps",)
+   CustomProperties Pin (PinId=C319439A9AFF4BE590CB5BAF47A2A662,PinName="[1]",PinType.PinCategory="string",DefaultValue="Fill only",)
+   CustomProperties Pin (PinId=D35BF5320C034446AF6332B7EC950E5B,PinName="[2]",PinType.PinCategory="string",DefaultValue="Off",)
+   CustomProperties Pin (PinId=FA1FCF07B5244C20BE9C85C965C81F54,PinName="Array",Direction="EGPD_Output",PinType.PinCategory="string",PinType.ContainerType=Array,LinkedTo=(K2Node_CallFunction_0 194637F309D94DB9B5D005FE6623F57D,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_0"
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/SystemCore.ModAPI'",MemberName="RegisterModOptions")
+   NodePosX=500
+   NodePosY=0
+   NodeGuid=1517C60CAB46486D82E3A33A96BFDE43
+   CustomProperties Pin (PinId=02D51BE9D94E40A2BCC207773A137F35,PinName="execute",PinType.PinCategory="exec",LinkedTo=(K2Node_Event_0 9CD4D2BBAC0543788388C34A75B04245,),)
+   CustomProperties Pin (PinId=C1A7B793E6F14A3CADD3EB15DB304DC1,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",LinkedTo=(K2Node_CallFunction_2 493A8C1EA96E4FEBB116A53118543931,),)
+   CustomProperties Pin (PinId=B7F470254ABC42139C7DE3B24A973127,PinName="self",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/SystemCore.ModAPI'",LinkedTo=(K2Node_CallFunction_1 3FC0D2AAFB534F27B6BB17CD50EE3840,),)
+   CustomProperties Pin (PinId=CF4EC506B12F4B69959AB14CEE3142E0,PinName="WorldContext",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",LinkedTo=(K2Node_Self_0 931AC82F9C4749909F0BC9C9B31483BA,),)
+   CustomProperties Pin (PinId=C320E4E45C8B4FEC8E159748C17D3659,PinName="optionId",PinType.PinCategory="string",DefaultValue="AutoAssign.Mode",)
+   CustomProperties Pin (PinId=58BF269DCAA64DCDA66DBBF4B32BE706,PinName="optionDisplayName",PinType.PinCategory="string",DefaultValue="Auto-Assign Whiskers",)
+   CustomProperties Pin (PinId=194637F309D94DB9B5D005FE6623F57D,PinName="Values",PinType.PinCategory="string",PinType.ContainerType=Array,LinkedTo=(K2Node_MakeArray_0 FA1FCF07B5244C20BE9C85C965C81F54,),)
+   CustomProperties Pin (PinId=5EEC647CFB6249298B211532A1248131,PinName="DefaultValue",PinType.PinCategory="string",DefaultValue="Fill + guild swaps",)
+   CustomProperties Pin (PinId=65D5D450860445979ED67D4057F0333A,PinName="optionDescription",PinType.PinCategory="string",DefaultValue="Fill + guild swaps: fills empty jobs with the best free Whisker and swaps workers into their own guild. Fill only: fills empty jobs, no swaps. Off: no hiring, swaps, priority moves or Top Up (Re-educate has its own switch).",)
+   CustomProperties Pin (PinId=7887C73FCB184BDFB32458374A9862E7,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_1"
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/SystemCore.ModAPI'",MemberName="GetModAPI")
+   NodePosX=200
+   NodePosY=250
+   NodeGuid=6CEB17DD1A264B43BB6FA0384EE1DC38
+   CustomProperties Pin (PinId=5EC7BE17FB8546E2B2843F83243EA821,PinName="WorldContext",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",LinkedTo=(K2Node_Self_0 931AC82F9C4749909F0BC9C9B31483BA,),)
+   CustomProperties Pin (PinId=3FC0D2AAFB534F27B6BB17CD50EE3840,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/SystemCore.ModAPI'",LinkedTo=(K2Node_CallFunction_0 B7F470254ABC42139C7DE3B24A973127,K2Node_CallFunction_2 12D8BD887B9D4465A4E1F64041DE9DC9,K2Node_CallFunction_3 3D2F5876D4A34ED1A36E7C9116FDA35A,K2Node_CallFunction_4 1E4DB229997244A593E69C534B78605A,K2Node_CallFunction_5 255B99016E3B420B9F4B1A5C6D5967DD,K2Node_CallFunction_6 80D3E180B1CF431287462F63D118BB88,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_Self Name="K2Node_Self_0"
+   NodePosX=0
+   NodePosY=250
+   NodeGuid=E1677E4E64C2499A98592A7AE12484E1
+   CustomProperties Pin (PinId=931AC82F9C4749909F0BC9C9B31483BA,PinName="self",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="self",LinkedTo=(K2Node_CallFunction_1 5EC7BE17FB8546E2B2843F83243EA821,K2Node_CallFunction_0 CF4EC506B12F4B69959AB14CEE3142E0,K2Node_CallFunction_2 7EA5B0965FA043C58A6390DBC3BC8DFF,K2Node_CallFunction_3 B3977641A7394A36AAF373F4DFEBB42F,K2Node_CallFunction_4 4FAF076DB3324BD3B14673369091140F,K2Node_CallFunction_5 529AF7613FBF4E0096880D03F2B8BF4D,K2Node_CallFunction_6 AE5E2DB9BC054092979B1FD191B0FCE8,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_MakeArray Name="K2Node_MakeArray_1"
+   NumInputs=15
+   NodePosX=300
+   NodePosY=800
+   NodeGuid=8C7596E2E71F4DE6A66868C7AFB65EAE
+   CustomProperties Pin (PinId=EA2A09846E4A495B9A7BD0691B970723,PinName="[0]",PinType.PinCategory="string",DefaultValue="0",)
+   CustomProperties Pin (PinId=A5E7A5872164433AA610686476132351,PinName="[1]",PinType.PinCategory="string",DefaultValue="2",)
+   CustomProperties Pin (PinId=2651585E053544349E16A3B4D4BA1989,PinName="[2]",PinType.PinCategory="string",DefaultValue="4",)
+   CustomProperties Pin (PinId=940B80463FEC45FBADD69F79DA6B96F6,PinName="[3]",PinType.PinCategory="string",DefaultValue="6",)
+   CustomProperties Pin (PinId=CEF05E1A66AA463C8F0D6E895AEDBF45,PinName="[4]",PinType.PinCategory="string",DefaultValue="8",)
+   CustomProperties Pin (PinId=BE7E986E37F74984AACC075718F2A885,PinName="[5]",PinType.PinCategory="string",DefaultValue="10",)
+   CustomProperties Pin (PinId=350A3E0ED79A40DD889F2CAFE5944736,PinName="[6]",PinType.PinCategory="string",DefaultValue="15",)
+   CustomProperties Pin (PinId=05716B78DC58459A8B9D96501187B7C4,PinName="[7]",PinType.PinCategory="string",DefaultValue="20",)
+   CustomProperties Pin (PinId=0D144B9F7748444DAB5B73272FD9439B,PinName="[8]",PinType.PinCategory="string",DefaultValue="2 + Top Up",)
+   CustomProperties Pin (PinId=0028273CA2384894802F88ED39415286,PinName="[9]",PinType.PinCategory="string",DefaultValue="4 + Top Up",)
+   CustomProperties Pin (PinId=9780F3EC1E0048F5AD0D9A0ECB2ECEFE,PinName="[10]",PinType.PinCategory="string",DefaultValue="6 + Top Up",)
+   CustomProperties Pin (PinId=774B1F78895C43C4AF025786116A8743,PinName="[11]",PinType.PinCategory="string",DefaultValue="8 + Top Up",)
+   CustomProperties Pin (PinId=BA618EB31124460496B2835FB0F0CED4,PinName="[12]",PinType.PinCategory="string",DefaultValue="10 + Top Up",)
+   CustomProperties Pin (PinId=331F66E9EA5A4454A2E5D898AD8BFFBF,PinName="[13]",PinType.PinCategory="string",DefaultValue="15 + Top Up",)
+   CustomProperties Pin (PinId=A4B05428F1154200B57932D61479356B,PinName="[14]",PinType.PinCategory="string",DefaultValue="20 + Top Up",)
+   CustomProperties Pin (PinId=CE2475D3761744469ED8DAF0CB8BF942,PinName="Array",Direction="EGPD_Output",PinType.PinCategory="string",PinType.ContainerType=Array,LinkedTo=(K2Node_CallFunction_2 C06AD0EC74C5467396E2B420D66CCF20,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_2"
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/SystemCore.ModAPI'",MemberName="RegisterModOptions")
+   NodePosX=500
+   NodePosY=600
+   NodeGuid=F9ABD0DB6CA244CAA37AD3F71A8F6416
+   CustomProperties Pin (PinId=493A8C1EA96E4FEBB116A53118543931,PinName="execute",PinType.PinCategory="exec",LinkedTo=(K2Node_CallFunction_0 C1A7B793E6F14A3CADD3EB15DB304DC1,),)
+   CustomProperties Pin (PinId=2BF6B18B0E18481795DDFA89ED4C02CE,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",LinkedTo=(K2Node_CallFunction_3 72077A730EB34EDBBD6B42DCF2CFA610,),)
+   CustomProperties Pin (PinId=12D8BD887B9D4465A4E1F64041DE9DC9,PinName="self",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/SystemCore.ModAPI'",LinkedTo=(K2Node_CallFunction_1 3FC0D2AAFB534F27B6BB17CD50EE3840,),)
+   CustomProperties Pin (PinId=7EA5B0965FA043C58A6390DBC3BC8DFF,PinName="WorldContext",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",LinkedTo=(K2Node_Self_0 931AC82F9C4749909F0BC9C9B31483BA,),)
+   CustomProperties Pin (PinId=54A76D57C58F497CA269F8A613D8360E,PinName="optionId",PinType.PinCategory="string",DefaultValue="AutoAssign.Builders",)
+   CustomProperties Pin (PinId=2436F3F63C3745099526171C3979036D,PinName="optionDisplayName",PinType.PinCategory="string",DefaultValue="Auto-Assign: Keep Free for Building",)
+   CustomProperties Pin (PinId=C06AD0EC74C5467396E2B420D66CCF20,PinName="Values",PinType.PinCategory="string",PinType.ContainerType=Array,LinkedTo=(K2Node_MakeArray_1 CE2475D3761744469ED8DAF0CB8BF942,),)
+   CustomProperties Pin (PinId=2E5747ACB1134441B9E928AA068D289A,PinName="DefaultValue",PinType.PinCategory="string",DefaultValue="4",)
+   CustomProperties Pin (PinId=5B3CC38380D3457F98F5BBCDD4EA055C,PinName="optionDescription",PinType.PinCategory="string",DefaultValue="How many Whiskers to leave without a job for building and hauling. "+ Top Up" also frees the least useful workers (paused and Low priority buildings first) when you drop below that number.",)
+   CustomProperties Pin (PinId=E9329D7EAB0C4C3DB9FB3882DC5A4647,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_MakeArray Name="K2Node_MakeArray_2"
+   NumInputs=2
+   NodePosX=300
+   NodePosY=1400
+   NodeGuid=ED0B06CFB0804C9E9A527A2B51CE0B6F
+   CustomProperties Pin (PinId=922E5F7768F94C4AA6ED7115B8F8A25D,PinName="[0]",PinType.PinCategory="string",DefaultValue="Off",)
+   CustomProperties Pin (PinId=4805D8F773A74B4D8B8C95FBAC914698,PinName="[1]",PinType.PinCategory="string",DefaultValue="On",)
+   CustomProperties Pin (PinId=35C58BABB90948D0AB8E1A7504C6A61B,PinName="Array",Direction="EGPD_Output",PinType.PinCategory="string",PinType.ContainerType=Array,LinkedTo=(K2Node_CallFunction_3 4328D2F7BB9247D684CB4D63593EC8E7,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_3"
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/SystemCore.ModAPI'",MemberName="RegisterModOptions")
+   NodePosX=500
+   NodePosY=1200
+   NodeGuid=6CFDA8EBB0814EDC93EC0784072D5E08
+   CustomProperties Pin (PinId=72077A730EB34EDBBD6B42DCF2CFA610,PinName="execute",PinType.PinCategory="exec",LinkedTo=(K2Node_CallFunction_2 2BF6B18B0E18481795DDFA89ED4C02CE,),)
+   CustomProperties Pin (PinId=5F3360496B394081B8A36B612E0AEBDC,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",LinkedTo=(K2Node_CallFunction_4 51F81024F8344AC58A598C6AD233D851,),)
+   CustomProperties Pin (PinId=3D2F5876D4A34ED1A36E7C9116FDA35A,PinName="self",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/SystemCore.ModAPI'",LinkedTo=(K2Node_CallFunction_1 3FC0D2AAFB534F27B6BB17CD50EE3840,),)
+   CustomProperties Pin (PinId=B3977641A7394A36AAF373F4DFEBB42F,PinName="WorldContext",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",LinkedTo=(K2Node_Self_0 931AC82F9C4749909F0BC9C9B31483BA,),)
+   CustomProperties Pin (PinId=DF415B6F52CD4957A897B744EDD7785A,PinName="optionId",PinType.PinCategory="string",DefaultValue="AutoAssign.Reeducate",)
+   CustomProperties Pin (PinId=E3BD16306AAA45318A47E44CBEBDC5AD,PinName="optionDisplayName",PinType.PinCategory="string",DefaultValue="Auto-Assign: Re-educate (beta)",)
+   CustomProperties Pin (PinId=4328D2F7BB9247D684CB4D63593EC8E7,PinName="Values",PinType.PinCategory="string",PinType.ContainerType=Array,LinkedTo=(K2Node_MakeArray_2 35C58BABB90948D0AB8E1A7504C6A61B,),)
+   CustomProperties Pin (PinId=B246A06ABBFE4AB4B1D3358FD0E95473,PinName="DefaultValue",PinType.PinCategory="string",DefaultValue="Off",)
+   CustomProperties Pin (PinId=ED91732F7E254360869D956D2DC30A03,PinName="optionDescription",PinType.PinCategory="string",DefaultValue="On: uses your School to retrain Whiskers working outside their guild. Picks the most-needed guild, seats a free teacher of that guild, turns on guild teaching, and sends mismatched workers to study. Graduates return to work. When no guild gaps remain, it teaches the skill (Apprentice, Educated, etc.) that the most empty job slots are waiting for.",)
+   CustomProperties Pin (PinId=60805C8E354345B3876A5472135B654A,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_MakeArray Name="K2Node_MakeArray_3"
+   NumInputs=2
+   NodePosX=-200
+   NodePosY=2000
+   NodeGuid=823E64882C4242D885E4AD371AD49DC1
+   CustomProperties Pin (PinId=7C6B54FDD3C54B35B8D19158F457D41D,PinName="[0]",PinType.PinCategory="string",DefaultValue="End of night only",)
+   CustomProperties Pin (PinId=FE12408C79304D0C8B63F86D55896581,PinName="[1]",PinType.PinCategory="string",DefaultValue="End of shift + end of night",)
+   CustomProperties Pin (PinId=4F92DAE501194D4BA9A7630155D3C528,PinName="Array",Direction="EGPD_Output",PinType.PinCategory="string",PinType.ContainerType=Array,LinkedTo=(K2Node_CallFunction_4 DA7078A7480940209EBF75985DC48680,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_4"
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/SystemCore.ModAPI'",MemberName="RegisterModOptions")
+   NodePosX=0
+   NodePosY=1800
+   NodeGuid=65070DA590D0421D86B24972DA8B7F37
+   CustomProperties Pin (PinId=51F81024F8344AC58A598C6AD233D851,PinName="execute",PinType.PinCategory="exec",LinkedTo=(K2Node_CallFunction_3 5F3360496B394081B8A36B612E0AEBDC,),)
+   CustomProperties Pin (PinId=CCDB4A2D0F93455DBC422077849C0A3C,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",LinkedTo=(K2Node_CallFunction_5 FA7F89BBDB854FC68F8252E8358BDB6F,),)
+   CustomProperties Pin (PinId=1E4DB229997244A593E69C534B78605A,PinName="self",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/SystemCore.ModAPI'",LinkedTo=(K2Node_CallFunction_1 3FC0D2AAFB534F27B6BB17CD50EE3840,),)
+   CustomProperties Pin (PinId=4FAF076DB3324BD3B14673369091140F,PinName="WorldContext",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",LinkedTo=(K2Node_Self_0 931AC82F9C4749909F0BC9C9B31483BA,),)
+   CustomProperties Pin (PinId=5877F6B927F9453781091B96DF12D2F6,PinName="optionId",PinType.PinCategory="string",DefaultValue="AutoAssign.DailyWhen2",)
+   CustomProperties Pin (PinId=C615EAACF7634101A0733CB75687466A,PinName="optionDisplayName",PinType.PinCategory="string",DefaultValue="Auto-Assign: Daily Log Update",)
+   CustomProperties Pin (PinId=DA7078A7480940209EBF75985DC48680,PinName="Values",PinType.PinCategory="string",PinType.ContainerType=Array,LinkedTo=(K2Node_MakeArray_3 4F92DAE501194D4BA9A7630155D3C528,),)
+   CustomProperties Pin (PinId=972AC81AE44643BF89596E35F9C9E909,PinName="DefaultValue",PinType.PinCategory="string",DefaultValue="End of shift + end of night",)
+   CustomProperties Pin (PinId=A97C1765B73B42AC8637587D66D9F2FD,PinName="optionDescription",PinType.PinCategory="string",DefaultValue="Only used when High Priority is Auto (from Daily Log). Each update looks at the last full 24 hours. End of night only: once a day, when the new day starts. End of shift + end of night: also when the workday ends (that day's work plus the previous night).",)
+   CustomProperties Pin (PinId=072F7A51BCB74F5EB9A7F1095182D819,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_MakeArray Name="K2Node_MakeArray_4"
+   NumInputs=9
+   NodePosX=300
+   NodePosY=1700
+   NodeGuid=8954E68DFFFE4B4486CD03BF3E81E7C3
+   CustomProperties Pin (PinId=15CA1A4C574A42B5AA0AFBEFFC8E1972,PinName="[0]",PinType.PinCategory="string",DefaultValue="None",)
+   CustomProperties Pin (PinId=6AC22B9377754F0CB7F1A8E03700927E,PinName="[1]",PinType.PinCategory="string",DefaultValue="Auto (from Daily Log)",)
+   CustomProperties Pin (PinId=0D9A5897459F4DBABCF0E21031A1DD65,PinName="[2]",PinType.PinCategory="string",DefaultValue="Food",)
+   CustomProperties Pin (PinId=8498EACFB8D94227A32535C680751A3D,PinName="[3]",PinType.PinCategory="string",DefaultValue="Food + Planks",)
+   CustomProperties Pin (PinId=2FA665DB0D4B4FEDB53D9270615A6C96,PinName="[4]",PinType.PinCategory="string",DefaultValue="Food + Logs + Planks",)
+   CustomProperties Pin (PinId=59DC153E34E643AAA578FC83F86AE638,PinName="[5]",PinType.PinCategory="string",DefaultValue="Materials (Logs, Ore, Planks, Metal)",)
+   CustomProperties Pin (PinId=D3ADE3CBA529493A9A10F2956DE07957,PinName="[6]",PinType.PinCategory="string",DefaultValue="Food + Materials",)
+   CustomProperties Pin (PinId=185EFAF402EC40C590B9D28B7A928F56,PinName="[7]",PinType.PinCategory="string",DefaultValue="Crafted Goods",)
+   CustomProperties Pin (PinId=7A234475CDBB43ADAC05EC3B91AC6AD5,PinName="[8]",PinType.PinCategory="string",DefaultValue="Fuel + Metal",)
+   CustomProperties Pin (PinId=7009787DE1B44FB79C6F9D132DC861F2,PinName="Array",Direction="EGPD_Output",PinType.PinCategory="string",PinType.ContainerType=Array,LinkedTo=(K2Node_CallFunction_5 E3DFCCE99A764CF9B722B6825717B6EF,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_5"
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/SystemCore.ModAPI'",MemberName="RegisterModOptions")
+   NodePosX=500
+   NodePosY=1500
+   NodeGuid=96D200FA6F6C4A28A6E23A16AD802A8F
+   CustomProperties Pin (PinId=FA7F89BBDB854FC68F8252E8358BDB6F,PinName="execute",PinType.PinCategory="exec",LinkedTo=(K2Node_CallFunction_4 CCDB4A2D0F93455DBC422077849C0A3C,),)
+   CustomProperties Pin (PinId=C20C5F90638C4D74AF5BC1B3CCC8B44E,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",LinkedTo=(K2Node_CallFunction_6 3B5FEDEF87BA430B9B375441A6824ABF,),)
+   CustomProperties Pin (PinId=255B99016E3B420B9F4B1A5C6D5967DD,PinName="self",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/SystemCore.ModAPI'",LinkedTo=(K2Node_CallFunction_1 3FC0D2AAFB534F27B6BB17CD50EE3840,),)
+   CustomProperties Pin (PinId=529AF7613FBF4E0096880D03F2B8BF4D,PinName="WorldContext",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",LinkedTo=(K2Node_Self_0 931AC82F9C4749909F0BC9C9B31483BA,),)
+   CustomProperties Pin (PinId=8C16DD697B984AB5AA848A1E2E0216CC,PinName="optionId",PinType.PinCategory="string",DefaultValue="AutoAssign.HighPrio",)
+   CustomProperties Pin (PinId=12E553E836A345EFB0BACF970B9B4033,PinName="optionDisplayName",PinType.PinCategory="string",DefaultValue="Auto-Assign: High Priority",)
+   CustomProperties Pin (PinId=E3DFCCE99A764CF9B722B6825717B6EF,PinName="Values",PinType.PinCategory="string",PinType.ContainerType=Array,LinkedTo=(K2Node_MakeArray_4 7009787DE1B44FB79C6F9D132DC861F2,),)
+   CustomProperties Pin (PinId=200D4F2E93934884934DEDBCA28EBBF0,PinName="DefaultValue",PinType.PinCategory="string",DefaultValue="None",)
+   CustomProperties Pin (PinId=AEBCF574101347BD8A9717A79D704114,PinName="optionDescription",PinType.PinCategory="string",DefaultValue="These jobs are filled first. If nobody is free, one worker per tick is moved over from a Low priority building. Auto (from Daily Log): reads yesterday in the Daily log; any category that used more than it made goes High, and Logs/Ore/Planks/Metal/Fuel/Crafted Goods that used under a third of what they made go Low (Food never goes Low automatically). Trade is ignored. Your Low Priority pick still applies where Auto says Normal.",)
+   CustomProperties Pin (PinId=20AF24E4139C470CB40D8EE9951ADC0B,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_MakeArray Name="K2Node_MakeArray_5"
+   NumInputs=6
+   NodePosX=800
+   NodePosY=1700
+   NodeGuid=C37F5A0F137C438EA93474BF04BFDEEA
+   CustomProperties Pin (PinId=9E79C5E7E6CD406A9E87260CA4B42482,PinName="[0]",PinType.PinCategory="string",DefaultValue="None",)
+   CustomProperties Pin (PinId=735D1C57C1B04657828DD6BA94015E5B,PinName="[1]",PinType.PinCategory="string",DefaultValue="Services",)
+   CustomProperties Pin (PinId=FA1EC49849B3419892804599B5FA7797,PinName="[2]",PinType.PinCategory="string",DefaultValue="Crafted Goods",)
+   CustomProperties Pin (PinId=489C0690C38E4CA1A5CA3ACFF83613A4,PinName="[3]",PinType.PinCategory="string",DefaultValue="Services + Crafted Goods",)
+   CustomProperties Pin (PinId=503077B15D33421A9A33FF59A551B0CD,PinName="[4]",PinType.PinCategory="string",DefaultValue="Fuel",)
+   CustomProperties Pin (PinId=33FF65ED81A3481D94B1BB5057A062BA,PinName="[5]",PinType.PinCategory="string",DefaultValue="Services + Fuel",)
+   CustomProperties Pin (PinId=FC1E98CDBB15484B88C286A1A2AC3FC8,PinName="Array",Direction="EGPD_Output",PinType.PinCategory="string",PinType.ContainerType=Array,LinkedTo=(K2Node_CallFunction_6 644329D87D9241DAB72083E80E3676CF,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_6"
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/SystemCore.ModAPI'",MemberName="RegisterModOptions")
+   NodePosX=1000
+   NodePosY=1500
+   NodeGuid=60F26E808A8B4919B5D73509FB63E2FE
+   CustomProperties Pin (PinId=3B5FEDEF87BA430B9B375441A6824ABF,PinName="execute",PinType.PinCategory="exec",LinkedTo=(K2Node_CallFunction_5 C20C5F90638C4D74AF5BC1B3CCC8B44E,),)
+   CustomProperties Pin (PinId=E30D2901AE3148FC8A1D164DE996A6EE,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",)
+   CustomProperties Pin (PinId=80D3E180B1CF431287462F63D118BB88,PinName="self",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/SystemCore.ModAPI'",LinkedTo=(K2Node_CallFunction_1 3FC0D2AAFB534F27B6BB17CD50EE3840,),)
+   CustomProperties Pin (PinId=AE5E2DB9BC054092979B1FD191B0FCE8,PinName="WorldContext",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",LinkedTo=(K2Node_Self_0 931AC82F9C4749909F0BC9C9B31483BA,),)
+   CustomProperties Pin (PinId=DFC1FE7BBD4943A08528AC269DC1E044,PinName="optionId",PinType.PinCategory="string",DefaultValue="AutoAssign.LowPrio",)
+   CustomProperties Pin (PinId=2D3E48F43A874245BA28709B1189C6BD,PinName="optionDisplayName",PinType.PinCategory="string",DefaultValue="Auto-Assign: Low Priority",)
+   CustomProperties Pin (PinId=644329D87D9241DAB72083E80E3676CF,PinName="Values",PinType.PinCategory="string",PinType.ContainerType=Array,LinkedTo=(K2Node_MakeArray_5 FC1E98CDBB15484B88C286A1A2AC3FC8,),)
+   CustomProperties Pin (PinId=74AAE7E7CCBA4ED699510E33FE12E473,PinName="DefaultValue",PinType.PinCategory="string",DefaultValue="None",)
+   CustomProperties Pin (PinId=BE4835AA2F0E48F8ADA473BCA1532B04,PinName="optionDescription",PinType.PinCategory="string",DefaultValue="These jobs are filled last, and are the first place workers are taken from for High priority jobs and Top Up. If a category is in both, High wins.",)
+   CustomProperties Pin (PinId=669205B3A6B4401DA6ADD7A6A6A05AB7,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",)
+End Object
