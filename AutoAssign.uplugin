@@ -1,7 +1,7 @@
 {
 	"Name": "Auto Assign",
 	"Description": "Autoassigns Whiskers to the most efficient setup and also autoassigns Whisker to teach, to get the best efficiency from your Whiskers with less work!",
-	"Version": "1.1",
+	"Version": "1.1.1",
 	"CreatedBy": "GooberGoofyGang",
 	"EngineVersion": "5.8"
 }
