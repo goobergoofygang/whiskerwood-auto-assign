@@ -66,7 +66,7 @@ Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallF
    CustomProperties Pin (PinId=02A94D25ED134F7EBC7E212FF480C880,PinName="self",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/SystemCore.ModAPI'",LinkedTo=(K2Node_CallFunction_0 978B0201B05B4AB2871C2637D9AE3F94,),)
    CustomProperties Pin (PinId=9B824A8CFA524926A46BF260D57DC67F,PinName="WorldContext",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",LinkedTo=(K2Node_Self_0 457B388DEEF248B89DB68FFC5979BB52,),)
    CustomProperties Pin (PinId=DF30C0B1830346D4B996E2F6CC95AB47,PinName="optionId",PinType.PinCategory="string",DefaultValue="AutoAssign.Mode",)
-   CustomProperties Pin (PinId=A86579057F3542C8A24BAAFB8C8017A2,PinName="optionDisplayName",PinType.PinCategory="string",DefaultValue="Auto-Assign Whiskers",)
+   CustomProperties Pin (PinId=A86579057F3542C8A24BAAFB8C8017A2,PinName="optionDisplayName",PinType.PinCategory="string",DefaultValue="Auto-Assign Whiskers v1.1.1",)
    CustomProperties Pin (PinId=8273EEEAC67049C28E492439CE17DD1E,PinName="Values",PinType.PinCategory="string",PinType.ContainerType=Array,LinkedTo=(K2Node_MakeArray_0 014994BC006F4653BB223170B40B7654,),)
    CustomProperties Pin (PinId=244D6218C90842D698249EC42D23D39D,PinName="DefaultValue",PinType.PinCategory="string",DefaultValue="Fill + guild swaps",)
    CustomProperties Pin (PinId=5731DEC6EEFC43B9A1BC663AE6AD0922,PinName="optionDescription",PinType.PinCategory="string",DefaultValue="Fill + guild swaps: fills empty jobs with the best free Whisker and swaps workers into their own guild. Fill only: fills empty jobs, no swaps. Off: no hiring, swaps, priority moves or Top Up (Re-educate has its own switch).",)
@@ -429,7 +429,7 @@ Begin Object Class=/Script/BlueprintGraph.K2Node_CommutativeAssociativeBinaryOpe
    NodePosX=1700
    NodePosY=650
    NodeGuid=EFCDCF28EFC546EEBEBC6D0944217440
-   CustomProperties Pin (PinId=47F1979C688E4EC0B6A210940A77E861,PinName="A",PinType.PinCategory="string",DefaultValue="[AutoAssign] v1.1 ready",)
+   CustomProperties Pin (PinId=47F1979C688E4EC0B6A210940A77E861,PinName="A",PinType.PinCategory="string",DefaultValue="[AutoAssign] v1.1.1 ready",)
    CustomProperties Pin (PinId=76B1B22B7E28443EBF586712572FC5F1,PinName="B",PinType.PinCategory="string",DefaultValue="",)
    CustomProperties Pin (PinId=1CB27F1E95EB49C3AEA11BC9A369630A,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="string",LinkedTo=(K2Node_CallFunction_17 447AF4A59AF748719A40ED75ED12D49E,),)
 End Object
